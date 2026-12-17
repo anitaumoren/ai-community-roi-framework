@@ -1,0 +1,11 @@
+Month,Pillar,Metric,Revenue_Mechanism,Current_Value,Target_Value,Previous_Month,Data_Source,Notes_or_Action
+2026-12,Acquisition,Community-Influenced Sign-Ups (%),CAC Reduction,[X%],[Y%],[Z%],UTM + Onboarding Survey,Tag Discord and GitHub links in welcome flow
+2026-12,Acquisition,Self-Serve Paid Upgrades Influenced ($),Pipeline / ARR,[$ Amount],[$ Target],[$ Prev],Stripe + PostHog,Track accounts with community touchpoint before upgrade
+2026-12,Activation,Median Time to First API Call (Hours),Free-to-Paid Speed,[X hrs],[Y hrs],[Z hrs],Product Telemetry + Discord,Audit quickstart steps where builders stall
+2026-12,Activation,7-Day Activation Rate (%),Free-to-Paid Speed,[X%],[Y%],[Z%],Product Telemetry,New joiners completing first working API call in 7 days
+2026-12,Expansion,High-Intent DQL Signals Flagged (Count),Enterprise Upsell,[Count],[Target],[Prev],Discord + Usage Alerts,Flag rate-limit hits and scaling/architecture questions
+2026-12,Expansion,DQLs Routed to Sales (Count),Enterprise Upsell,[Count],[Target],[Prev],CRM / Slack Handoff,Include thread links and usage context
+2026-12,Efficiency,Peer-Resolved Support Questions (%),Cost Reduction,[X%],[Y%],[Z%],Discord + GitHub Discussions,Questions solved by champions vs internal engineers
+2026-12,Efficiency,Estimated Engineering Hours Saved (Hrs),Cost Reduction,[Hrs],[Target],[Prev],Ticket Count x 20 min avg,Multiply by blended engineering hourly rate for dollar ROI
+2026-12,Retention,90-Day Retention (Community-Active %),Churn Reduction,[X%],[Y%],[Z%],CRM + Discord,Compare against non-community cohort
+2026-12,Retention,Net Dollar Expansion (Community-Active %),Account Growth,[X%],[Y%],[Z%],Stripe + CRM,Track tier upgrades among active community accounts
